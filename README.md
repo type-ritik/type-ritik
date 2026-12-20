@@ -72,6 +72,7 @@ A social networking application built with Java Spring Boot, React, and PostgreS
 - GitHub: [@type-ritik](https://github.com/type-ritik)
 - Portfolio: [My Portfolio](https://type-ritik-portfolio.onrender.com/)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/type-ritik/)
+- Resume: [My Resume](https://docs.google.com/document/d/1hZL-xH25DmHe2UsIogttnnEcpL1ogUPZcp8N2ZLdvk8/edit?tab=t.0)
 
 ---
 
