@@ -60,6 +60,7 @@ A social networking application built with Java Spring Boot, React, and PostgreS
 
 ### 🎯 Current Focus
 
+- Exploring (LLMs) Large Language Models
 - Building a deeper understanding of computer science fundamentals.
 - Designing reliable and maintainable backend systems.
 - Understanding databases, concurrency, and distributed communication.
